@@ -107,4 +107,4 @@ Les dates d'emprunt sont saisies année / mois / jour et validées via `java.tim
 
 ## Auteur
 
-Jean-Samuel HAUDIE — Projet Scala, EFREI Paris
+Jean-Samuel HAUDIE — Projet Scala, IA School
